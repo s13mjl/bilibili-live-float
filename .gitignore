@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+debug.log
+edge_login.log
+login_flow.log
+
+# Backup files
+*.bak
+*.bak.*
+
+# Build artifacts
+*.spec
+build/
+dist/
+
+# Development scripts
+apply_fix*.py
+fix_*.py
+check_*.py
+verify.py
+inspect_run.py
+patch*.py
+read_edge_cookies.py
+dump_edge_cookies.py
+find_*.py
+debug_*.md
+edge_*.md
+fix_*.md
+root_cause_*.md
+wbi_*.md
+
+# Other
+*.md.bak
+*.txt.bak
